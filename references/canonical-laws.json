@@ -42,7 +42,7 @@
     "slug": "wgg",
     "abbreviation": "WGG",
     "title": "Wohnungsgemeinnützigkeitsgesetz",
-    "gesetzesnummer": "10002540",
+    "gesetzesnummer": "10011509",
     "aliases": [
       "wgg",
       "wohnungsgemeinnuetzigkeitsgesetz",
@@ -55,7 +55,7 @@
     "slug": "heizkg",
     "abbreviation": "HeizKG",
     "title": "Heizkostenabrechnungsgesetz",
-    "gesetzesnummer": "10002894",
+    "gesetzesnummer": "10007277",
     "aliases": [
       "heizkg",
       "heizkostenabrechnungsgesetz"
@@ -67,7 +67,7 @@
     "slug": "mieweg",
     "abbreviation": "MieWeG",
     "title": "Mieten-Wertsicherungs-Begrenzungsgesetz",
-    "gesetzesnummer": "20012543",
+    "gesetzesnummer": "20013068",
     "aliases": [
       "mieweg",
       "mietenwertsicherungsbegrenzungsgesetz"
@@ -103,7 +103,7 @@
     "slug": "fagg",
     "abbreviation": "FAGG",
     "title": "Fern- und Auswärtsgeschäfte-Gesetz",
-    "gesetzesnummer": "20008855",
+    "gesetzesnummer": "20008847",
     "aliases": [
       "fagg",
       "fernundauswaertsgeschaeftegesetz",
@@ -128,7 +128,7 @@
     "slug": "vkrg",
     "abbreviation": "VKrG",
     "title": "Verbraucherkreditgesetz",
-    "gesetzesnummer": "20006841",
+    "gesetzesnummer": "20006780",
     "aliases": [
       "vkrg",
       "verbraucherkreditgesetz"
@@ -140,7 +140,7 @@
     "slug": "hikrg",
     "abbreviation": "HIKrG",
     "title": "Hypothekar- und Immobilienkreditgesetz",
-    "gesetzesnummer": "20009477",
+    "gesetzesnummer": "20009367",
     "aliases": [
       "hikrg",
       "hypothekarundimmobilienkreditgesetz"
@@ -233,7 +233,7 @@
     "slug": "bao",
     "abbreviation": "BAO",
     "title": "Bundesabgabenordnung",
-    "gesetzesnummer": "10004407",
+    "gesetzesnummer": "10003940",
     "aliases": [
       "bao",
       "bundesabgabenordnung"
@@ -245,7 +245,7 @@
     "slug": "gebg",
     "abbreviation": "GebG",
     "title": "Gebührengesetz 1957",
-    "gesetzesnummer": "10003923",
+    "gesetzesnummer": "10003882",
     "aliases": [
       "gebg",
       "gebg1957",
@@ -259,7 +259,7 @@
     "slug": "grestg",
     "abbreviation": "GrEStG",
     "title": "Grunderwerbsteuergesetz 1987",
-    "gesetzesnummer": "10004513",
+    "gesetzesnummer": "10004531",
     "aliases": [
       "grestg",
       "grestg1987",
@@ -286,7 +286,7 @@
     "slug": "avg",
     "abbreviation": "AVG",
     "title": "Allgemeines Verwaltungsverfahrensgesetz 1991",
-    "gesetzesnummer": "10005780",
+    "gesetzesnummer": "10005768",
     "aliases": [
       "avg",
       "avg1991",
@@ -299,7 +299,7 @@
     "slug": "vstg",
     "abbreviation": "VStG",
     "title": "Verwaltungsstrafgesetz 1991",
-    "gesetzesnummer": "10005782",
+    "gesetzesnummer": "10005770",
     "aliases": [
       "vstg",
       "vstg1991",
@@ -312,7 +312,7 @@
     "slug": "vvg",
     "abbreviation": "VVG",
     "title": "Verwaltungsvollstreckungsgesetz 1991",
-    "gesetzesnummer": "10005784",
+    "gesetzesnummer": "10005772",
     "aliases": [
       "vvg",
       "vvg1991",
@@ -337,7 +337,7 @@
     "slug": "vwgg",
     "abbreviation": "VwGG",
     "title": "Verwaltungsgerichtshofgesetz 1985",
-    "gesetzesnummer": "10000729",
+    "gesetzesnummer": "10000795",
     "aliases": [
       "vwgg",
       "vwgg1985",
@@ -350,7 +350,7 @@
     "slug": "vfgg",
     "abbreviation": "VfGG",
     "title": "Verfassungsgerichtshofgesetz 1953",
-    "gesetzesnummer": "10000261",
+    "gesetzesnummer": "10000245",
     "aliases": [
       "vfgg",
       "vfgg1953",
@@ -413,7 +413,7 @@
     "slug": "stvo",
     "abbreviation": "StVO",
     "title": "Straßenverkehrsordnung 1960",
-    "gesetzesnummer": "10002177",
+    "gesetzesnummer": "10011336",
     "aliases": [
       "stvo",
       "stvo1960",
@@ -427,7 +427,7 @@
     "slug": "kfg",
     "abbreviation": "KFG",
     "title": "Kraftfahrgesetz 1967",
-    "gesetzesnummer": "10002206",
+    "gesetzesnummer": "10011384",
     "aliases": [
       "kfg",
       "kfg1967",
@@ -452,7 +452,7 @@
     "slug": "jn",
     "abbreviation": "JN",
     "title": "Jurisdiktionsnorm",
-    "gesetzesnummer": "10001698",
+    "gesetzesnummer": "10001697",
     "aliases": [
       "jn",
       "jurisdiktionsnorm"
@@ -490,7 +490,7 @@
     "slug": "asgg",
     "abbreviation": "ASGG",
     "title": "Arbeits- und Sozialgerichtsgesetz",
-    "gesetzesnummer": "10008620",
+    "gesetzesnummer": "10000813",
     "aliases": [
       "asgg",
       "arbeitsundsozialgerichtsgesetz"
@@ -550,7 +550,7 @@
     "slug": "arg",
     "abbreviation": "ARG",
     "title": "Arbeitsruhegesetz",
-    "gesetzesnummer": "10008544",
+    "gesetzesnummer": "10008541",
     "aliases": [
       "arg",
       "arbeitsruhegesetz"
@@ -562,7 +562,7 @@
     "slug": "urlg",
     "abbreviation": "UrlG",
     "title": "Urlaubsgesetz",
-    "gesetzesnummer": "10008390",
+    "gesetzesnummer": "10008376",
     "aliases": [
       "urlg",
       "urlaubsgesetz"
@@ -574,7 +574,7 @@
     "slug": "dhg",
     "abbreviation": "DHG",
     "title": "Dienstnehmerhaftpflichtgesetz",
-    "gesetzesnummer": "10008182",
+    "gesetzesnummer": "10008209",
     "aliases": [
       "dhg",
       "dienstnehmerhaftpflichtgesetz"
@@ -586,7 +586,7 @@
     "slug": "uwg",
     "abbreviation": "UWG",
     "title": "Bundesgesetz gegen den unlauteren Wettbewerb 1984",
-    "gesetzesnummer": "10002670",
+    "gesetzesnummer": "10002665",
     "aliases": [
       "uwg",
       "unlautererwettbewerb"
@@ -598,7 +598,7 @@
     "slug": "kartg",
     "abbreviation": "KartG",
     "title": "Kartellgesetz 2005",
-    "gesetzesnummer": "20004386",
+    "gesetzesnummer": "20004174",
     "aliases": [
       "kartg",
       "kartg2005",
@@ -623,7 +623,7 @@
     "slug": "patg",
     "abbreviation": "PatG",
     "title": "Patentgesetz 1970",
-    "gesetzesnummer": "10002167",
+    "gesetzesnummer": "10002181",
     "aliases": [
       "patg",
       "patg1970",
@@ -636,7 +636,7 @@
     "slug": "mschg",
     "abbreviation": "MSchG",
     "title": "Markenschutzgesetz 1970",
-    "gesetzesnummer": "10002168",
+    "gesetzesnummer": "10002180",
     "aliases": [
       "mschg",
       "mschg1970",
